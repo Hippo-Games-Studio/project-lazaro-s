@@ -300,7 +300,7 @@ namespace Lazaro.Editor
             var camera = new GameObject("Main Camera").AddComponent<Camera>();
             camera.tag = "MainCamera";
             camera.orthographic = true;
-            camera.orthographicSize = 9.5f;
+            camera.orthographicSize = 7.2f;
             camera.gameObject.AddComponent<AudioListener>();
             camera.gameObject.AddComponent<PrototypeCamera>().Configure(actor.transform);
             actor.AddComponent<PrototypeLocomotion>().Configure(camera, movement, animator);

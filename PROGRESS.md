@@ -142,3 +142,10 @@ Manter o registro cumulativo e alterar o status apenas com evidência. Se houver
 - Console com 0 erros e 0 avisos. Tundra build success em 0,75 s após remoção do verificador temporário. Cena Prototype_Locomotion preservada.
 - **Pendências:** build Windows x64, avaliação humana de conforto da movimentação e aceite de Diego. Corrida, agachamento, interações, equipamentos e esquadrão continuam nas etapas planejadas.
 - **Assets de terceiros:** procedência e licença de redistribuição documentadas em Docs/Licenses/Unity-Companion-License.md.
+
+### LAB-002 — Enquadramento mais próximo
+
+- Por orientação de Diego, tamanho ortográfico da câmera da cena Prototype_GameplayLab reduzido de 9,5 para 7,2 (24,2% menor; personagem aproximadamente 32% maior na projeção). O builder usa o mesmo valor. Rotação, offset, acompanhamento e controle foram preservados; Prototype_Locomotion permanece com 8,5.
+- Salvo pelo Inspector do Editor, que também serializou a configuração padrão UniversalAdditionalCameraData da URP na câmera. Comparação visual em Game View mostrou melhor leitura do Kyle, dos obstáculos e das faixas próximas. Play Mode iniciado e encerrado; Console permaneceu com 0 erros e 0 avisos durante o teste breve. Percurso completo e conforto do enquadramento aguardam a avaliação de Diego.
+- **Revisão independente:** aprovada tecnicamente. Kyle, pátio e corredor interno permaneceram legíveis; Play Mode com 0 erros e 0 avisos no Console e Tundra build success em 1,82 s. A cena anterior permanece preservada.
+- Os sete testes de movimentação anteriores não foram repetidos porque o controle e a física permaneceram intactos. Build Windows x64 e aceite de Diego pendentes.
