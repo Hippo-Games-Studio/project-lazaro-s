@@ -114,6 +114,7 @@ A atuação dos agentes é coordenada pelo Codex gerente. Diego define a direç�
 - **Gerente:** organiza as tarefas, define responsáveis e dependências, acompanha a execução, resolve conflitos de escopo e encaminha a entrega integrada para revisão.
 - **Agente de código:** implementa sistemas e integrações C# dentro do escopo da tarefa. Coordena com o agente de cenário as alterações que exigirem referências a cenas ou prefabs.
 - **Agente de cenário:** constrói e organiza cenas, prefabs, geometrias, materiais e assets do laboratório ou conteúdo aprovado, usando as APIs do Editor quando disponíveis.
+- **Agente de pesquisa de assets:** inventaria assets existentes e fontes licenciadas, recomenda recursos conforme a sprint, verifica compatibilidade e licença e coordena a integração. Importa assets somente dentro do escopo autorizado.
 - **Agente avaliador:** revisa independentemente a entrega integrada, confere os critérios de aceitação, executa os testes proporcionais possíveis e registra se a entrega está tecnicamente aprovada ou precisa de correções.
 - **Agente de Git:** prepara os arquivos auditados, preserva metadados e histórico, verifica exclusões, licenças e o estado do Git. Realiza commit e push ao repositório autorizado somente após aprovação técnica do avaliador e conforme autorização de Diego.
 
